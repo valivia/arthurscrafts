@@ -15,7 +15,7 @@
 
 <nav class="main">
     <ul class="list">
-        {@render Link("Workshops", "/workshops")}
+        {@render Link("Commissions", "/commissions")}
 
         <li class="logo">
             <a

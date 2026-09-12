@@ -3,10 +3,10 @@
 </script>
 
 <svelte:head>
-    <title>Workshops | Arthur's Crafts</title>
+    <title>Commissions | Arthur's Crafts</title>
 </svelte:head>
 
 <Header>
-    <h1>Workshops</h1>
+    <h1>Commissions</h1>
     <p>Coming soon</p>
 </Header>

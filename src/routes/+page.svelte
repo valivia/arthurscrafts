@@ -21,21 +21,18 @@
         </p>
 
         <p>
-            I also offer <a href="/workshops"> Workshops </a> on a variety of traditional
-            skills and crafts.
-        </p>
-
+            I sell most of my stock items in person at events, however I also offer commissions for specific items, that can be customised to your requirements.
         <p>
-            Take a look at my <a href="/gallery"> gallery </a>  to see some of my past pieces, and my
-            workshops page to see my upcoming courses. I do accept commissions
-            via my
+            Take a look at my <a href="/gallery"> gallery </a> to see some of my past pieces,
+            and my <a href="/commissions">commissions</a> page to see what's currently in production.  Contact me via my
             <a
                 href="mailto: {PUBLIC_EMAIL}?subject =F contact"
                 target="_blank"
                 aria-label="Email"
             >
-                email.
+                email
             </a>
+            for commission enquiries
         </p>
     </section>
 </main>
