@@ -1,10 +1,9 @@
 <script lang="ts">
-    import {
-        PUBLIC_EMAIL,
-        PUBLIC_INSTAGRAM,
-    } from "$env/static/public";
+    import { PUBLIC_INSTAGRAM } from '$app/env/public';
     import LogoInstagram from "virtual:icons/carbon/logoInstagram";
     import EmailIcon from "virtual:icons/carbon/email";
+    import { reveal } from '#components/parts/Email.svelte';
+    let email = "#";
 </script>
 
 <section>
@@ -15,7 +14,10 @@
     >
         <LogoInstagram />
     </a>
-    <a target="_blank" href="mailto: {PUBLIC_EMAIL}" aria-label="Email">
+    <span>
+
+    </span>
+    <a target="_blank" href={email} aria-label="Email" onmouseenter={() => email = `mailto: ${reveal()}`}>
         <EmailIcon />
     </a>
 </section>

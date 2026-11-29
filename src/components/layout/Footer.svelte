@@ -1,25 +1,16 @@
 <script lang="ts">
-    import { PUBLIC_EMAIL, PUBLIC_INSTAGRAM } from "$env/static/public";
+    import Email from '#components/parts/Email.svelte';
+    import { PUBLIC_INSTAGRAM } from '$app/env/public';
 </script>
 
 <footer>
     <section>
         <h2>Contact</h2>
 
-        {#if PUBLIC_EMAIL}
             <span>
-                Email:
-                <a
-                    href="mailto:  {PUBLIC_EMAIL}?subject =F contact"
-                    target="_blank"
-                    aria-label="Email"
-                >
-                    {PUBLIC_EMAIL}
-                </a>
+                Email: <Email/>
             </span>
-        {/if}
 
-        {#if PUBLIC_INSTAGRAM}
             <span>
                 Instagram:
                 <a
@@ -30,7 +21,6 @@
                     @{PUBLIC_INSTAGRAM}
                 </a>
             </span>
-        {/if}
     </section>
     <div class="detail">
         <p>
