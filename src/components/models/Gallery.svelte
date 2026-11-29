@@ -1,7 +1,7 @@
 <script lang="ts">
-    import GalleryImage from "components/parts/GalleryImage.svelte";
-    import { IChevronLeft, IChevronRight } from "lib/icons";
-    import { getImageUrl, type Image } from "lib/Image";
+    import GalleryImage from "#components/parts/GalleryImage.svelte";
+    import { IChevronLeft, IChevronRight } from "#lib/icons";
+    import { getImageUrl, type Image } from "#lib/Image";
     import { fly } from "svelte/transition";
 
     interface Props {
@@ -72,7 +72,7 @@
 </section>
 
 <style lang="scss">
-    @use "styles/parts/breakpoint" as *;
+    @use "#styles/parts/breakpoint" as *;
 
     section {
         display: flex;

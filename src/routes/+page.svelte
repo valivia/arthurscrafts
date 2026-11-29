@@ -1,6 +1,5 @@
 <script>
-    import { PUBLIC_EMAIL } from "$env/static/public";
-    import Socials from "components/models/Socials.svelte";
+    import Socials from "#components/models/Socials.svelte";
 </script>
 
 <header>
@@ -22,23 +21,21 @@
 
         <p>
             I sell most of my stock items in person at events, however I also offer commissions for specific items, that can be customised to your requirements.
-        <p>
-            Take a look at my <a href="/gallery"> gallery </a> to see some of my past pieces,
-            and my <a href="/commissions">commissions</a> page to see what's currently in production.  Contact me via my
-            <a
-                href="mailto: {PUBLIC_EMAIL}?subject =F contact"
-                target="_blank"
-                aria-label="Email"
-            >
-                email
-            </a>
-            for commission enquiries
+        </p><p>
+            Take a look at my
+            <a href="/gallery">gallery</a>
+
+            to see some of my past pieces,
+            and my
+
+            <a href="/commissions">commissions</a>
+            page to see what's currently in production.  Contact me via my email for commission enquiries
         </p>
     </section>
 </main>
 
 <style lang="scss">
-    @use "styles/parts/utils" as *;
+    @use "#styles/parts/utils" as *;
     $color: rgba(0, 0, 0, 0.6);
 
     header {

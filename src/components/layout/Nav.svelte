@@ -1,15 +1,15 @@
 <script lang="ts">
     import Logo from "./Logo.svelte";
-    import { page } from "$app/stores";
+    import { page } from '$app/state';
 </script>
 
 {#snippet Link(name: string, url: string)}
     <li class="button">
         <a
             href={url}
-            aria-current={$page.url.pathname === url}
-            data-sveltekit-keepfocus>{name}</a
-        >
+            aria-current={page.url.pathname === url}
+            data-sveltekit-reset="false"
+        >{name}</a>
     </li>
 {/snippet}
 
@@ -21,8 +21,8 @@
             <a
                 href={"/"}
                 aria-label="Home"
-                aria-current={$page.url.pathname === "/"}
-                data-sveltekit-keepfocus
+                aria-current={page.url.pathname === "/"}
+                data-sveltekit-reset="false"
             >
                 <Logo />
             </a>
@@ -33,7 +33,7 @@
 </nav>
 
 <style lang="scss">
-    @use "styles/parts/utils" as *;
+    @use "#styles/parts/utils" as *;
 
     $height: 4rem;
     $padding: 1rem;

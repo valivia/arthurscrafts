@@ -1,6 +1,6 @@
 <script lang="ts">
-    import Header from "components/models/Header.svelte";
-    import Gallery from "components/models/Gallery.svelte";
+    import Header from "#components/models/Header.svelte";
+    import Gallery from "#components/models/Gallery.svelte";
 
     let { data } = $props();
 

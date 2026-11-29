@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { getImageUrl, type Image } from "lib/Image";
+    import { getImageUrl, type Image } from "#lib/Image";
 
     interface Props {
         image: Image;
@@ -25,7 +25,7 @@
 </button>
 
 <style lang="scss">
-    @use "styles/parts/utils" as *;
+    @use "#styles/parts/utils" as *;
 
     button {
         all: unset;
